@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="미대엄마 교육톡방">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="미대엄마 교육톡방의 진행 중·예정 공구 일정과 추천템을 한곳에. 미술·교구, 도서, 생활 특가를 보고 쿠팡파트너스 링크를 복사해 공유하세요.">
+<meta name="description" content="미대엄마 교육톡방의 진행 중·예정 공구 일정과 추천템을 한곳에. 미술·교구, 도서, 살림템을 보고 쿠팡파트너스 링크를 복사해 공유하세요.">
 <meta property="og:title" content="미대엄마 교육톡방 · 추천템 &amp; 공구 안내">
 <meta property="og:description" content="진행 중·예정 공구 일정과 톡방 추천템 모음. 링크 복사해서 바로 공유하세요.">
 <meta property="og:type" content="website">
@@ -73,7 +73,7 @@
   .gg-list{display:flex;flex-direction:column;gap:9px}
   .gg{
     border:1px solid var(--line);border-radius:14px;padding:11px 12px;background:#fff;
-    display:flex;align-items:center;gap:10px;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
   }
   .gg-main{flex:1;min-width:0}
   .gg-name{display:block;font-size:14.5px;font-weight:700;letter-spacing:-.01em;line-height:1.4}
@@ -85,6 +85,12 @@
   .st-live{background:var(--sage);color:#fff}
   .st-soon{background:var(--sage-soft);color:#4F6B45}
   .st-done{background:#F1EADC;color:#A3927F}
+  .gg-go{
+    flex:1 0 100%;margin-top:1px;display:flex;align-items:center;justify-content:center;gap:5px;
+    background:var(--terra);color:#fff;border-radius:11px;padding:9px 10px;
+    font-size:13px;font-weight:800;letter-spacing:-.01em;text-decoration:none;line-height:1.3;
+  }
+  .gg-go:active{filter:brightness(.95)}
   .gg-note{margin:11px 0 0;font-size:11.5px;color:var(--ink-soft);line-height:1.55;background:var(--paper2);border-radius:11px;padding:9px 11px}
 
   /* ---------- filter bar ---------- */
@@ -183,6 +189,22 @@
   .empty .big{font-size:28px;display:block;margin-bottom:8px}
   .empty[hidden]{display:none}
 
+  /* ---------- 스마트스토어 ---------- */
+  .store{margin:16px 16px 0}
+  .store-link{
+    display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink);
+    background:linear-gradient(145deg,#E4EDDD,#FFFDF8 78%);
+    border:1px solid #CBDCBF;border-radius:var(--radius);padding:16px 15px;
+    box-shadow:var(--shadow);
+  }
+  .store-link:active{filter:brightness(.98)}
+  .store-link .st-emoji{flex:0 0 auto;font-size:27px;line-height:1}
+  .store-link .st-body{flex:1;min-width:0}
+  .store-link .st-kicker{display:block;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:#4F6B45}
+  .store-link .st-title{display:block;margin-top:2px;font-size:16px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+  .store-link .st-desc{display:block;margin-top:3px;font-size:12px;color:var(--ink-soft);line-height:1.5}
+  .store-link .st-arrow{flex:0 0 auto;font-size:18px;font-weight:800;color:var(--terra)}
+
   /* ---------- footer ---------- */
   footer{
     margin:22px 16px 0;padding:14px 14px 4px;border-top:1px solid var(--line);
@@ -239,6 +261,7 @@
             <span class="gg-date">12/2(수) ~ 12/6(일)</span>
           </div>
           <span class="gg-state"></span>
+          <a class="gg-go" href="https://cafe.naver.com/artistmom/20183" target="_blank" rel="noopener">구매하러 가기 →</a>
         </div>
         <div class="gg" data-start="2026-12-08" data-end="2026-12-11">
           <div class="gg-main">
@@ -284,13 +307,13 @@
           <button class="pill" type="button" data-cat="all" aria-pressed="true">전체</button>
           <button class="pill" type="button" data-cat="art" aria-pressed="false">미술·교구</button>
           <button class="pill" type="button" data-cat="book" aria-pressed="false">도서</button>
-          <button class="pill" type="button" data-cat="life" aria-pressed="false">생활·특가</button>
+          <button class="pill" type="button" data-cat="life" aria-pressed="false">살림템</button>
           <button class="pill" type="button" data-cat="season" aria-pressed="false">시즌 기획전</button>
         </div>
       </div>
 
       <div class="grid">
-        <p class="count"><span id="count">전체 9개</span><span>🎁 교육톡방 추천템 &amp; 오늘의 특가</span></p>
+        <p class="count"><span id="count">전체 4개</span><span>🎁 교육톡방 추천템</span></p>
 
         <!-- 톡방 추천템 1 -->
         <article class="pick" data-cat="art"
@@ -307,20 +330,6 @@
         </article>
 
         <!-- 톡방 추천템 2 -->
-        <article class="pick" data-cat="art"
-          data-text="종이나라 캐치티니핑 나라싸인펜 12색 사인펜 미술 교구 어린이">
-          <div class="head"><span class="cat art">미술·교구</span><span class="src">톡방 추천</span></div>
-          <h2>종이나라 캐치티니핑 나라싸인펜 12색</h2>
-          <p class="desc">캐치티니핑 캐릭터가 들어간 12색 사인펜이에요.</p>
-          <div class="price"><span class="off">34%</span><span class="now">3,930원</span><span class="was">6,000원</span></div>
-          <span class="flag">🚀 로켓배송</span>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8JFWFKdhY" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8JFWFKdhY">링크 복사</button>
-          </div>
-        </article>
-
-        <!-- 톡방 추천템 3 -->
         <article class="pick" data-cat="book"
           data-text="진짜 진짜 쉬운 첫 종이접기 100 길벗스쿨 도서 책 종이접기 놀이">
           <div class="head"><span class="cat book">도서</span><span class="src">톡방 추천</span></div>
@@ -334,7 +343,20 @@
           </div>
         </article>
 
-        <!-- 톡방 추천템 4 -->
+        <!-- 톡방 추천템 3 · 살림템 -->
+        <article class="pick" data-cat="life"
+          data-text="미스터밀크 제주 성이시돌 목장 우유스틱 간식 아이 간식 우유 살림템">
+          <div class="head"><span class="cat life">살림템</span><span class="src">톡방 추천</span></div>
+          <h2>미스터밀크 제주 성이시돌 목장 우유스틱</h2>
+          <p class="desc">제주 목장 우유로 만든 우유스틱. 아이 간식으로 좋아요.</p>
+          <div class="price"><span class="off">15%</span><span class="now">19,680원</span></div>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/i8IwBs3R00" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8IwBs3R00">링크 복사</button>
+          </div>
+        </article>
+
+        <!-- 시즌 기획전 -->
         <article class="pick" data-cat="season"
           data-text="쿠팡 크리스마스 선물 마켓 시즌 기획전 12월 24일 연말 선물">
           <div class="head"><span class="cat season">시즌 기획전</span><span class="src">톡방 추천</span></div>
@@ -348,71 +370,6 @@
           </div>
         </article>
 
-        <!-- 오늘의 특가 1 -->
-        <article class="pick" data-cat="life"
-          data-text="미스터밀크 제주 성이시돌 목장 우유스틱 간식 아이 간식 우유">
-          <div class="head"><span class="cat life">생활·특가</span><span class="src">오늘의 특가</span></div>
-          <h2>미스터밀크 제주 성이시돌 목장 우유스틱</h2>
-          <p class="desc">제주 목장 우유로 만든 우유스틱. 아이 간식으로 좋아요.</p>
-          <div class="price"><span class="off">15%</span><span class="now">19,680원</span></div>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8IwBs3R00" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8IwBs3R00">링크 복사</button>
-          </div>
-        </article>
-
-        <!-- 오늘의 특가 2 -->
-        <article class="pick" data-cat="life"
-          data-text="도브 뷰티 바 센서티브 스킨 비누 4개입 세안 비누">
-          <div class="head"><span class="cat life">생활·특가</span><span class="src">오늘의 특가</span></div>
-          <h2>도브 뷰티 바 센서티브 스킨 비누 4개입</h2>
-          <p class="desc">순한 세안·목욕용 비누 4개입 구성이에요.</p>
-          <div class="price"><span class="off">15%</span><span class="now">9,490원</span></div>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8OGvJBVkG" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8OGvJBVkG">링크 복사</button>
-          </div>
-        </article>
-
-        <!-- 오늘의 특가 3 -->
-        <article class="pick" data-cat="life"
-          data-text="토레타 제로 24개 이온 음료 제로 칼로리 음료">
-          <div class="head"><span class="cat life">생활·특가</span><span class="src">오늘의 특가</span></div>
-          <h2>토레타 제로 24개</h2>
-          <p class="desc">제로 칼로리 이온 음료, 24개 묶음이에요.</p>
-          <div class="price"><span class="off">25%</span><span class="now">18,050원</span></div>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8OH55ggVg" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8OH55ggVg">링크 복사</button>
-          </div>
-        </article>
-
-        <!-- 오늘의 특가 4 -->
-        <article class="pick" data-cat="life"
-          data-text="깨끗한나라 벚꽃 롤화장지 30개입 두루마리 휴지">
-          <div class="head"><span class="cat life">생활·특가</span><span class="src">오늘의 특가</span></div>
-          <h2>깨끗한나라 벚꽃 롤화장지 30개입</h2>
-          <p class="desc">30롤 묶음. 집에 쟁여두기 좋은 생활용품이에요.</p>
-          <div class="price"><span class="off">43%</span><span class="now">16,990원</span></div>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8OJEmZzVs" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8OJEmZzVs">링크 복사</button>
-          </div>
-        </article>
-
-        <!-- 오늘의 특가 5 -->
-        <article class="pick" data-cat="life"
-          data-text="ZooPark 포켓용 핫팩 40개 겨울 손난로 핫팩">
-          <div class="head"><span class="cat life">생활·특가</span><span class="src">오늘의 특가</span></div>
-          <h2>ZooPark 포켓용 핫팩 40개</h2>
-          <p class="desc">겨울철 등하교·야외활동에 챙기기 좋은 포켓 핫팩이에요.</p>
-          <div class="price"><span class="off">58%</span><span class="now">9,900원</span></div>
-          <div class="actions">
-            <a class="btn-go" href="https://link.coupang.com/a/i8OKTxWXK0" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
-            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/i8OKTxWXK0">링크 복사</button>
-          </div>
-        </article>
-
         <div class="empty" id="empty" hidden>
           <span class="big">🔎</span>
           찾는 상품이 아직 없어요.<br>
@@ -421,6 +378,18 @@
       </div>
     </section>
   </main>
+
+  <!-- 미대엄마 스마트스토어 -->
+  <section class="store" aria-label="미대엄마 스마트스토어">
+    <a class="store-link" href="https://smartstore.naver.com/artist_mom" target="_blank" rel="noopener">
+      <span class="st-emoji" aria-hidden="true">🛍️</span>
+      <span class="st-body">
+        <span class="st-kicker">NAVER SMARTSTORE</span>
+        <span class="st-title">미대엄마 스마트스토어 바로가기 →</span>
+        <span class="st-desc">공구·추천템을 네이버 스토어에서 바로 만나보세요.</span>
+      </span>
+    </a>
+  </section>
 
   <footer>
     <p class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
