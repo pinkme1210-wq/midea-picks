@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="미대엄마 교육톡방">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="미대엄마 교육톡방의 진행 중·예정 공구 일정과 추천템을 한곳에. 미술·교구, 도서, 살림템을 보고 쿠팡파트너스 링크를 복사해 공유하세요.">
+<meta name="description" content="미대엄마 교육톡방의 진행 중·예정 공구 일정과 추천템을 한곳에. 공부템·수학템, 미술·교구, 도서, 살림템을 보고 쿠팡파트너스 링크를 복사해 공유하세요.">
 <meta property="og:title" content="미대엄마 교육톡방 · 추천템 &amp; 공구 안내">
 <meta property="og:description" content="진행 중·예정 공구 일정과 톡방 추천템 모음. 링크 복사해서 바로 공유하세요.">
 <meta property="og:type" content="website">
@@ -158,6 +158,8 @@
   .cat.book{background:var(--sage-soft);color:#4F6B45}
   .cat.life{background:var(--gold-soft);color:#8A6620}
   .cat.season{background:#F0DFE3;color:#9B4258}
+  .cat.study{background:#E5EBF3;color:#3E587C}
+  .cat.math{background:#EDE6F2;color:#6A4C7C}
   .src{
     display:inline-block;font-size:10.5px;font-weight:700;color:#A08A72;
     border:1px solid var(--line);border-radius:999px;padding:2px 8px;
@@ -175,7 +177,11 @@
     font-size:11.5px;font-weight:700;color:#4F6B45;background:var(--sage-soft);
     border-radius:7px;padding:2px 8px;
   }
+  .pick .flag{align-self:flex-start}
   .flag.sale{color:#8A6620;background:var(--gold-soft)}
+  .flag.soldout{color:#8A7460;background:#F3EADB;font-weight:700}
+  .flags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}
+  .flags .flag{margin-top:0}
   .actions{display:flex;gap:8px;margin-top:12px}
   .actions a,.actions button{
     flex:1;display:flex;align-items:center;justify-content:center;gap:5px;
@@ -254,6 +260,7 @@
 
   <section class="howto">
     <p>교육톡방에서 나누는 <b>공구 일정</b>과 <b>추천템</b>을 한곳에 모았어요.<br>
+      <b>공부템·수학템</b> 22개를 새로 담았어요. 아래 버튼으로 골라 보세요.<br>
       상품은 <b>[쿠팡에서 보기]</b>로 바로 가고, <b>[링크 복사]</b>를 누르면 카톡방에 그대로 붙일 수 있어요.</p>
     <span class="tip">공구 일정·가격은 사정에 따라 바뀔 수 있어요 · 2026.12.02 기준</span>
   </section>
@@ -315,6 +322,8 @@
         </div>
         <div class="pills" role="group" aria-label="카테고리">
           <button class="pill" type="button" data-cat="all" aria-pressed="true">전체</button>
+          <button class="pill" type="button" data-cat="study" aria-pressed="false">공부템</button>
+          <button class="pill" type="button" data-cat="math" aria-pressed="false">수학템</button>
           <button class="pill" type="button" data-cat="art" aria-pressed="false">미술·교구</button>
           <button class="pill" type="button" data-cat="book" aria-pressed="false">도서</button>
           <button class="pill" type="button" data-cat="life" aria-pressed="false">살림템</button>
@@ -323,7 +332,229 @@
       </div>
 
       <div class="grid">
-        <p class="count"><span id="count">전체 4개</span><span>🎁 교육톡방 추천템</span></p>
+        <p class="count"><span id="count">전체 26개</span><span>🎁 교육톡방 추천템</span></p>
+
+        <article class="pick" data-cat="study"
+          data-text="공부템 필통 대치동 필통 문구 학용품 필기구">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>대치동 필통</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0ukV5aTY" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0ukV5aTY">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 오답 도장 오답도장 스탬프 티쳐스 채점">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>티쳐스 추천 오답도장</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0wbKf5JQ" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0wbKf5JQ">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 스터디 플래너 학습 계획표 공부 계획 다이어리">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>스터디 플래너</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0CooV3E4" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0CooV3E4">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 오답노트 오답 노트 공책 문제 정리">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>오답노트</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0D9IGdMa" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0D9IGdMa">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 받아쓰기 노트 가로 노트 국어 공책">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>가로 받아쓰기 노트</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0GjkJpAq" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0GjkJpAq">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 영어 노트 고학년 영어공책 줄노트">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>고학년 영어 노트</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0KhqXbwq" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0KhqXbwq">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 영어 단어 노트 단어장 영단어 암기">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>영어 단어 노트 1</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0LTKTaVM" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0LTKTaVM">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 영어 단어 노트 단어장 영단어 암기">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>영어 단어 노트 2</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0Zy1ReQm" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0Zy1ReQm">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 영어 단어 노트 단어장 영단어 암기">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>영어 단어 노트 3</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn0XhqFqAm" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn0XhqFqAm">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 지우개 얇은 지우개 부분 지우개 문구">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>얇은 곳만 골라 지울 수 있는 지우개</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hn02ByMYpM" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hn02ByMYpM">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="study"
+          data-text="공부템 샤프 연필 샤프연필 필기구">
+          <div class="head"><span class="cat study">공부템</span><span class="src">톡방 추천</span></div>
+          <h2>샤프연필</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hzJeLw11VY" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hzJeLw11VY">링크 복사</button>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="math"
+          data-text="수학템 스탑워치 스톱워치 타이머 시간 재기 학습">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>스탑워치</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/h4PJu4P6aG" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/h4PJu4P6aG">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 독서대 책받침 북스탠드 각도조절">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>독서대</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hMfbg1PjCm" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hMfbg1PjCm">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 점보샤프 굵은 샤프 심 없는 샤프 필기구">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>점보샤프</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hMe7RwUznM" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hMe7RwUznM">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 지우개가루 청소기 책상 청소 미니 청소기">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>지우개가루 청소기</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hMe6GPqSdg" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hMe6GPqSdg">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 연필깎이 자동 연필깎이 문구">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>자동 연필깎이</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hMe5uDgpfU" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hMe5uDgpfU">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 투명 포스트잇 점착메모지 메모지">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>투명 포스트잇</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/hMfVlY6EjQ" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/hMfVlY6EjQ">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 수학 포스트잇 세트 모눈 점착메모지 좌표평면 도형 대칭">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>수학 포스트잇 세트</h2>
+          <div class="flags"><span class="flag soldout">현재 품절</span><span class="flag">✨ 미대엄마 추천</span></div>
+          <div class="actions">
+            <a class="btn-go" href="https://www.coupang.com/vp/products/9474420759?itemId=28202785924" target="_blank" rel="noopener nofollow">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://www.coupang.com/vp/products/9474420759?itemId=28202785924">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 수학 큐브 교구 연결큐브 수세기">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>수학 큐브</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/h4PoFfbdBc" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/h4PoFfbdBc">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 시계 메모지 시각 시간 점착메모지">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>시계 메모지</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/h4PGpMT1s4" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/h4PGpMT1s4">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 수학 오답 도장 오답노트 스탬프">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>수학오답 도장</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/h4QnCt7eCq" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/h4QnCt7eCq">링크 복사</button>
+          </div>
+        </article>
+        <article class="pick" data-cat="math"
+          data-text="수학템 전자사전 영어 사전 단어">
+          <div class="head"><span class="cat math">수학템</span><span class="src">톡방 추천</span></div>
+          <h2>전자사전</h2>
+          <span class="flag">✨ 미대엄마 추천</span>
+          <div class="actions">
+            <a class="btn-go" href="https://link.coupang.com/a/iu7mLwI8Xc" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 보기</a>
+            <button class="btn-copy" type="button" data-link="https://link.coupang.com/a/iu7mLwI8Xc">링크 복사</button>
+          </div>
+        </article>
 
         <!-- 톡방 추천템 1 -->
         <article class="pick" data-cat="art"
