@@ -8,7 +8,8 @@
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 전체 화면 (HTML · CSS · JS 포함, 외부 CDN 없음) |
-| `hero.png` | 상단 일러스트 |
+| `hero.jpg` | 상단 일러스트 (1600×878, 약 290KB — 카톡 미리보기·og:image용) |
+| `hero.webp` | 같은 그림의 webp (약 180KB, 지원 브라우저에서 우선 사용) |
 | `icon.png` | 홈 화면 추가용 아이콘 (`apple-touch-icon`) |
 
 ## 화면에 담긴 것
@@ -27,12 +28,13 @@
 3. 나오는 주소가 공개 주소가 됩니다.
 
 ### 새 GitHub 저장소 + Pages
-1. 새 **public** 저장소를 만들고 `index.html`, `hero.png`, `icon.png`를 루트에 올리기
+1. 새 **public** 저장소를 만들고 `index.html`, `hero.jpg`, `hero.webp`, `icon.png`를 루트에 올리기
 2. Settings → Pages → Source `Deploy from a branch` → `main` / `/ (root)` 저장
 3. `https://<아이디>.github.io/<저장소>/` 로 열립니다.
 
 ## 고칠 때
 
 - **공구 일정**: `index.html`의 `#gonggu` 안 `.gg` 한 줄을 복사해 이름과 `data-start`, `data-end`, 보이는 날짜만 바꾸면 됩니다.
+- **배너 그림**: 같은 이름(`hero.jpg`·`hero.webp`)으로 바꿔 올리면 카톡 미리보기(og:image)도 그대로 새 그림으로 바뀝니다. og:image는 절대 주소라 파일 이름을 바꾸면 `index.html`의 `og:image`도 같이 고쳐야 합니다.
 - **상품**: `.pick` 카드 하나를 복사해 `data-cat`, `data-text`, 이름·가격, `href`, `data-link`만 바꾸면 검색·필터에 자동으로 잡힙니다.
 - `data-cat` 값: `art`(미술·교구) · `book`(도서) · `life`(생활·특가) · `season`(시즌 기획전)
