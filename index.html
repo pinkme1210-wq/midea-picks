@@ -12,6 +12,12 @@
 <meta property="og:title" content="미대엄마 교육톡방 · 추천템 &amp; 공구 안내">
 <meta property="og:description" content="진행 중·예정 공구 일정과 톡방 추천템 모음. 링크 복사해서 바로 공유하세요.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://pinkme1210-wq.github.io/midea-picks/">
+<meta property="og:image" content="https://pinkme1210-wq.github.io/midea-picks/hero.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="878">
+<meta property="og:image:alt" content="눈 내리는 창가, 불빛 켜진 크리스마스 트리와 리본 선물 상자, 수채화 팔레트가 놓인 원목 책상">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="./icon.png">
 <link rel="icon" href="./icon.png">
 <style>
@@ -46,6 +52,7 @@
 
   /* ---------- hero ---------- */
   .hero{position:relative;overflow:hidden;border-radius:0 0 28px 28px;background:var(--paper2)}
+  .hero picture{display:block}
   .hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 55%}
   .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:72%;background:linear-gradient(to top,rgba(40,25,16,.92) 0%,rgba(40,25,16,.84) 16%,rgba(40,25,16,.62) 33%,rgba(40,25,16,.30) 52%,rgba(40,25,16,.08) 68%,rgba(40,25,16,0) 84%)}
   .hero-text{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;color:#FFF8EE}
@@ -235,7 +242,10 @@
 <div class="app">
 
   <header class="hero">
-    <img src="./hero.png" alt="눈 내리는 창가, 불빛 켜진 크리스마스 트리와 리본 선물 상자, 수채화 팔레트와 스케치북이 놓인 원목 책상">
+    <picture>
+      <source srcset="./hero.webp" type="image/webp">
+      <img src="./hero.jpg" width="1600" height="878" fetchpriority="high" decoding="async" alt="눈 내리는 창가, 불빛 켜진 크리스마스 트리와 리본 선물 상자, 수채화 팔레트와 스케치북이 놓인 원목 책상">
+    </picture>
     <div class="hero-text">
       <p class="eyebrow">미대엄마 교육톡방</p>
       <h1>🎨 추천템 &amp; 공구 안내</h1>
